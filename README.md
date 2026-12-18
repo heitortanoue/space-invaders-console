@@ -1,32 +1,31 @@
 # Space Invaders 👾 (Java)
 
-
-<!---Esses são exemplos. Veja https://shields.io para outras pessoas ou para personalizar este conjunto de escudos. Você pode querer incluir dependências, status do projeto e informações de licença aqui--->
+<!---These are examples. See https://shields.io for others or to customize this set of badges. You may want to include dependencies, project status, and license info here.--->
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/totoi690/space-invaders-console?style=for-the-badge)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 
 <img src="https://sm.ign.com/t/ign_pt/news/s/space-inva/space-invaders-movie-reportedly-hires-mortal-kombat-reboot-w_187h.h720.jpg" alt="Space Invaders" width="600"/>
 
-> Projeto da disciplina SCC0604 (Programação Orientada a Objetos), implementado em Java.
+> Project for the SCC0604 (Object-Oriented Programming) course, implemented in Java.
 
-Space Invaders é um jogo de tiro fixo bidimensional no qual o jogador controla uma nave com lasers movendo-a horizontalmente pela parte inferior da tela e atirando em alienígenas descendentes. O objetivo é derrotar cinco fileiras de dez alienígenas que se movem horizontalmente para frente e para trás na tela à medida que avançam em direção à parte inferior da tela. O jogador derrota um alienígena e ganha pontos, atirando nele com o canhão de laser. À medida que mais alienígenas são derrotados, o movimento dos alienígenas e a música do jogo aceleram.
+Space Invaders is a two-dimensional fixed-shooter game in which the player controls a laser cannon by moving it horizontally across the bottom of the screen and firing at descending aliens. The goal is to defeat five rows of ten aliens that move horizontally back and forth across the screen as they advance toward the bottom. The player defeats an alien and earns points by shooting it with the laser cannon. As more aliens are defeated, the aliens' movement and the game's music speed up.
 
-Os alienígenas tentam destruir a nave atirando nela enquanto se aproximam da parte inferior da tela. Se eles chegarem ao fundo, a invasão alienígena é bem sucedida e o jogo termina. Um "navio misterioso" especial ocasionalmente se moverá pela parte superior da tela e concederá pontos de bônus se for destruído. A nave é parcialmente protegida por vários bunkers de defesa estacionários que são gradualmente destruídos por projéteis dos alienígenas e do jogador.
+The aliens attempt to destroy the cannon by firing at it while approaching the bottom of the screen. If they reach the bottom, the alien invasion succeeds and the game ends. A special "mystery ship" occasionally moves across the top of the screen and awards bonus points if destroyed. The cannon is partially protected by several stationary defense bunkers that are gradually destroyed by projectiles from both the aliens and the player.
 
-## 🕹️ Como jogar
+## 🕹️ How to Play
 
-A - Move a nave para a esquerda
-D - Move a nave para a direita
-L - Atira
+A - Move the ship left
+D - Move the ship right
+L - Shoot
 
-## 👨🏻 Criador
+## 👨🏻 Creator
 
 <table>
   <tr>
     <td align="center">
       <a href="https://github.com/totoi690">
-        <img src="https://github.com/totoi690.png" width="100px;" alt="Foto de Heitor Tanoue no GitHub"/><br>
+        <img src="https://github.com/totoi690.png" width="100px;" alt="Heitor Tanoue's GitHub photo"/><br>
         <sub>
           <b>Heitor Tanoue</b>
         </sub>
@@ -36,6 +35,6 @@ L - Atira
 </table>
 
 
-## 📝 Licença
+## 📝 License
 
-Esse projeto está sob licença. Veja o arquivo [LICENÇA](LICENSE.md) para mais detalhes.
+This project is under a license. See the [LICENSE](LICENSE.md) file for more details.
